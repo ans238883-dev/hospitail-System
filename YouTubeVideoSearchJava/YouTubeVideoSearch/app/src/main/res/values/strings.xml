@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YouTube Video Search</string>
+    <string name="search_hint">Search YouTube videos</string>
+    <string name="search">Search</string>
+    <string name="thumbnail">Video thumbnail</string>
+    <string name="sort">Sort by</string>
+    <string-array name="sort_options"><item>Relevance</item><item>Upload date</item><item>View count</item><item>Rating</item></string-array>
+</resources>
